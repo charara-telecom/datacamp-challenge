@@ -6,7 +6,8 @@ from pathlib import Path
 import pandas as pd
 
 
-EVAL_SETS = ["test", "private_test"]
+# EVAL_SETS = ["test", "private_test"]
+EVAL_SETS = ["test"]
 
 
 def evaluate_model(model, X_test):
@@ -85,8 +86,12 @@ if __name__ == "__main__":
         help="",
     )
 
+    # args = parser.parse_args()
+    # sys.path.append(args.submission_dir)
+    # sys.path.append(Path(__file__).parent.resolve())
+    
     args = parser.parse_args()
-    sys.path.append(args.submission_dir)
-    sys.path.append(Path(__file__).parent.resolve())
+    sys.path.append(str(args.submission_dir))
+    sys.path.append(str(Path(__file__).parent.resolve()))
 
     main(Path(args.data_dir), Path(args.output_dir))

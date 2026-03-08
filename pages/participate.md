@@ -1,10 +1,17 @@
 # How to participate
 
-You should submit an untrained model in a python file `model.py` which contains
-your `class Model`, which will be imported, trained, and tested on Codalab.
+Welcome to the Paris Weather Prediction Challenge!
 
-See the "Seed" page for the outline of a `Model` class, with the expected
-function names.
+## The Task
+Your goal is to predict the `weather_main` category (Clear, Clouds, Rain, etc.) using bi-hourly meteorological data (temperature, humidity, wind, etc.). This is a **Multiclass Classification** task.
 
-See the "Timeline" page for additional information about the phases of this
-competition
+## Submission Format
+You must submit your code, not your predictions. 
+You need to compress a single Python file named exactly **`submission.py`** into a `.zip` archive. 
+
+Inside `submission.py`, you must define a function named `get_model()` which returns an untrained scikit-learn model or Pipeline. The Codabench servers will automatically import your function, train your model on the hidden training data, and evaluate it on the test data.
+
+See the **Seed** page for a working example to get you started!
+
+## Evaluation
+Submissions are evaluated based on **Macro F1-Score**.

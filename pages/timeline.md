@@ -1,11 +1,11 @@
 # Timeline
 
-## Development phase
-This phase should be used to tune your models, testing against a small
-set of testing data
+## Development Phase
+**Start:** July 10, 2025
+**End:** March 31, 2026
 
-## Final phase
-Resubmit your preferred submission from the development phase to test
-against a new set of testing data. Your model will be trained against
-the same set of training data as in the development phase. You may only
-make one submission to this phase, so choose wisely.
+During this phase, you have access to the public training data and can submit your models to the Codabench platform. The leaderboard will automatically update with your **F1-Score** evaluated on the public test set.
+
+Use this time to explore the data, engineer new features, and tune your hyperparameters! 
+
+*(Note: Ensure your final submission is uploaded before the deadline, as the system will automatically lock new submissions when the phase ends).*
